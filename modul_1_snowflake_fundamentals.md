@@ -336,15 +336,3 @@ DROP DATABASE IF EXISTS MY_FIRST_DATABASE;
 - Snowflake Hands-on Labs
 - Snowflake Community Challenges
 
----
-
-## 🚀 **URMĂTORUL PAS**
-
-**Modulul 2: SQL Avansat în Snowflake**
-- Snowflake-specific SQL features
-- Semi-structured data (JSON, XML)
-- External Tables și Materialized Views
-
----
-
-*Felicitări pentru completarea primului modul! Ai acum o bază solidă în arhitectura și conceptele fundamentale Snowflake.* 🎉

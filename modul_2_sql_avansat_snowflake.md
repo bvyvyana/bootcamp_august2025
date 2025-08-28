@@ -523,15 +523,3 @@ DROP DATABASE IF EXISTS JSON_DEMO;
 - Snowflake JSON Data Processing
 - Snowflake External Tables Lab
 
----
-
-## 🚀 **URMĂTORUL PAS**
-
-**Modulul 3: Data Engineering în Snowflake**
-- Snowpipe pentru data ingestion
-- Stored Procedures și UDFs
-- Tasks și Streams pentru orchestration
-
----
-
-*Felicitări pentru completarea celui de-al doilea modul! Ai acum expertiza în features-urile SQL avansate specifice Snowflake.* 🎉

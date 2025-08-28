@@ -621,15 +621,3 @@ DROP DATABASE IF EXISTS PIPELINE_DEMO;
 - Snowflake Data Pipeline Lab
 - Snowflake Stored Procedures Lab
 
----
-
-## 🚀 **URMĂTORUL PAS**
-
-**Modulul 4: Performance și Optimizare**
-- Query performance optimization
-- Clustering și partitioning
-- Cost optimization și resource management
-
----
-
-*Felicitări pentru completarea celui de-al treilea modul! Ai acum expertiza în data engineering avansat cu Snowflake.* 🎉
